@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>大学成绩管理系统</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html, body, #app { height: 100%; width: 100%; }
+    body {
+      font-family: '楷体', 'KaiTi', 'STKaiti', serif;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: #c0c4cc; border-radius: 3px; }
+    ::-webkit-scrollbar-thumb:hover { background: #909399; }
+    :root {
+      --primary: #4ff781;
+      --primary-light: #d0fa7b;
+      --primary-dark: #3a56d4;
+      --sidebar-bg: #e7e094;
+      --sidebar-hover: #23325c;
+      --bg: #65676c;
+      --card-shadow: 0 2px 12px rgba(79,110,247,0.08);
+      --card-radius: 12px;
+    }
+  </style>
+</head>
+<body>
+  <div id="app"></div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
