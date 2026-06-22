@@ -4,7 +4,7 @@ A web-based grade management platform for universities.
 
 ## Tech Stack
 
-- **Backend**: Spring Boot 3.2, Spring Data JPA, MySQL
+- **Backend**: Spring Boot 4, Spring Data JPA, MySQL
 - **Frontend**: Vue 3, Element Plus, Pinia, Axios
 - **Containerization**: Docker, Docker Compose
 
